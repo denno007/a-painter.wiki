@@ -1,0 +1,5 @@
+# Example of scaling resources in the cloud
+if website_traffic_increases:
+    scale_up_cloud_resources()
+else:
+    scale_down_cloud_resources()
